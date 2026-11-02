@@ -1,11 +1,20 @@
-import { AnalyticsHeadingPeriod } from './components'
-import { AnalyticsHeading } from './components'
+import {
+	AnalyticsCards,
+	AnalyticsChart,
+	AnalyticsHeadingPeriod,
+} from './components'
+import { useSales } from './model'
 
 export const AnalyticsPage = () => {
+	const { sales } = useSales()
+
 	return (
-		<div className='flex flex-col gap-4'>
-			<AnalyticsHeadingPeriod />
-			<AnalyticsHeading />
-		</div>
+		<>
+			<div className='flex flex-col gap-4'>
+				<AnalyticsHeadingPeriod />
+				<AnalyticsCards />
+				<AnalyticsChart rows={sales} />
+			</div>
+		</>
 	)
 }

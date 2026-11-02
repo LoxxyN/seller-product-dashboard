@@ -1,0 +1,14 @@
+.revenue-chart .recharts-area-curve {
+	stroke: var(--accent);
+	stroke-width: 2;
+}
+.revenue-chart .recharts-area-area {
+	fill: var(--accent);
+	fill-opacity: 0.1;
+}
+.revenue-chart .recharts-cartesian-grid line {
+	stroke: rgba(128, 128, 128, 0.25);
+}
+.revenue-chart .recharts-cartesian-axis-tick-value {
+	fill: var(--muted);
+}

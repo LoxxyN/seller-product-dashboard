@@ -1,7 +1,7 @@
 import { formatPrice } from '@shared/lib/utils'
 import { InfoCard } from '../info-card'
 
-export const AnalyticsHeading = () => {
+export const AnalyticsCards = () => {
 	return (
 		<>
 			<div className='flex w-full justify-evenly gap-3'>

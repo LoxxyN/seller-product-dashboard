@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+.idea
+.vscode
+.env
+.env.*
+*.log
+README.md
+AGENTS.md
+DESIGN.md
+PLAN.md
+Dockerfile
+docker-compose.yml
+data

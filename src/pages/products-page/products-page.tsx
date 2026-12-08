@@ -6,9 +6,9 @@ import {
 	ProductFilters,
 	ProductsTableEmpty,
 	ProductTable,
+	TablePagination,
 } from './components'
 import { useSortedProducts } from './components/product-table/use-sorted-products'
-import { TablePagination } from './components/table-pagination'
 import { ProductsLoading } from './loading'
 import { useProductFilters, useProducts } from './model'
 import { usePageParams } from './model/use-page-params'
